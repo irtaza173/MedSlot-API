@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MedSlot.Api/MedSlot.Api.csproj" />
+    <Project Path="src/MedSlot.Application/MedSlot.Application.csproj" />
+    <Project Path="src/MedSlot.Domain/MedSlot.Domain.csproj" />
+    <Project Path="src/MedSlot.Infrastructure/MedSlot.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MedSlot.Tests/MedSlot.Tests.csproj" />
+  </Folder>
+</Solution>

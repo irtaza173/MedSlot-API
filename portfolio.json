@@ -1,0 +1,16 @@
+{
+  "$schema_note": "Read by irtaza-portfolio.vercel.app. Delete this file to hide the project there.",
+  "show": true,
+  "order": 5,
+  "title": "MedSlot API",
+  "subtitle": "Appointment booking REST API",
+  "description": "Clinic booking API with JWT roles, a slot engine, double-booking protection down to a filtered unique index, and RFC 7807 errors.",
+  "tags": [
+    ".NET 10",
+    "EF Core",
+    "Clean Architecture",
+    "JWT"
+  ],
+  "stack": ".NET",
+  "image": "docs/card.webp"
+}
